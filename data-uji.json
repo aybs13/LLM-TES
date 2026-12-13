@@ -1,0 +1,41 @@
+[
+  {
+    "id": "K1",
+    "nama_usaha": "Kopi Pongtiku",
+    "kategori": "Minuman / Kopi",
+    "deskripsi_pemilik": "jual kopi arabika toraja dari kebun sendiri di sapan, ada bubuk sama biji. sudah jualan dari 2019, biasanya pesan lewat wa",
+    "produk": [
+      { "nama": "Kopi Arabika Toraja Bubuk 250 gr", "harga": 65000, "keterangan": "sangrai medium, giling halus" },
+      { "nama": "Kopi Arabika Toraja Biji 500 gr", "harga": 120000, "keterangan": "biji sangrai, cocok untuk kafe" },
+      { "nama": "Kopi Robusta Bubuk 250 gr", "harga": 40000, "keterangan": "rasa lebih pahit" }
+    ],
+    "whatsapp": "081200000001",
+    "alamat": "Jl. Pongtiku, Rantepao, Toraja Utara"
+  },
+  {
+    "id": "K2",
+    "nama_usaha": "Tenun Sa'dan Indo' Lai",
+    "kategori": "Kerajinan / Kain Tenun",
+    "deskripsi_pemilik": "kain tenun tangan motif toraja, dibuat ibu2 di sa'dan. ada kain, selendang, sama tas kecil",
+    "produk": [
+      { "nama": "Kain Tenun Motif Pa'tedong", "harga": 450000, "keterangan": "ukuran 2 x 0,7 meter" },
+      { "nama": "Selendang Tenun", "harga": 150000, "keterangan": "berbagai warna" },
+      { "nama": "Tas Kecil Tenun", "harga": 85000, "keterangan": "tas jinjing kecil" }
+    ],
+    "whatsapp": "081200000002",
+    "alamat": "Sa'dan Malimbong, Toraja Utara"
+  },
+  {
+    "id": "K3",
+    "nama_usaha": "Warung Pa'piong Mama Rina",
+    "kategori": "Kuliner / Makanan Khas",
+    "deskripsi_pemilik": "warung makan khas toraja, menu pa'piong ayam sama ikan, dimasak dalam bambu. buka tiap hari jam 10 sampe jam 8 malam",
+    "produk": [
+      { "nama": "Pa'piong Ayam", "harga": 35000, "keterangan": "porsi 1 orang + nasi" },
+      { "nama": "Pa'piong Ikan Mas", "harga": 40000, "keterangan": "porsi 1 orang + nasi" },
+      { "nama": "Es Markisa", "harga": 10000, "keterangan": "minuman" }
+    ],
+    "whatsapp": "081200000003",
+    "alamat": "Jl. Ahmad Yani, Rantepao, Toraja Utara"
+  }
+]

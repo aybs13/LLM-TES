@@ -1,0 +1,7 @@
+# API key - JANGAN diunggah
+.env
+
+# Hasil tes (berisi kunci model; jangan dibagikan ke penilai)
+hasil/
+
+node_modules/
