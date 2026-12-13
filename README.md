@@ -108,3 +108,20 @@ Tes dijalankan dengan 3 data UMKM contoh di Toraja Utara (kopi, tenun, kuliner),
 | Rata-rata token output | ±930 | ±1.260 |
 
 Kedua model sama-sama patuh pada format dan data input. Perbedaan terbesar ada pada kecepatan: Claude sekitar 12 kali lebih cepat dengan pengaturan bawaan masing-masing model. Penilaian kualitas konten oleh penilai manusia masih berlangsung.
+
+## Tips Tambahan
+
+### Merekap lembar penilaian lain
+
+Perintah `rekap` bisa diberi nama file kalau ada beberapa lembar penilaian, misalnya satu file per penilai:
+
+```
+node bandingkan-model.mjs rekap lembar-penilaian-budi.csv
+```
+
+File harus berada di folder `hasil/`. Rekapnya tersimpan sebagai `hasil/rekap-penilaian-budi.csv`, dan tabel perbandingan langsung tampil di terminal.
+
+### Catatan untuk ChatGPT (OpenAI)
+
+- Model lama seperti `gpt-5-mini` sudah dihentikan. Gunakan model yang masih aktif, misalnya `gpt-6.1-terra`.
+- API OpenAI memakai saldo terpisah dari langganan ChatGPT Plus. Kalau muncul error `429 ... no credits remaining`, isi saldo di platform.openai.com atau kosongkan `OPENAI_API_KEY` untuk melewati ChatGPT.
