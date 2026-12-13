@@ -91,3 +91,20 @@ pertimbangan keseluruhan.
   kemampuan mengikuti instruksi dari prompt yang sama.
 - Pemeriksaan "info tambahan" hanya indikasi otomatis. Tetap cek manual saat menilai akurasi.
 - Jangan unggah file `.env` ke GitHub.
+
+
+## Hasil Tes Awal (Desember 2026)
+
+Tes dijalankan dengan 3 data UMKM contoh di Toraja Utara (kopi, tenun, kuliner), masing-masing diulang 3 kali per model dengan prompt yang sama. ChatGPT belum diuji.
+
+| Aspek | Claude (claude-haiku-5-5) | Gemini (gemini-flash-latest) |
+|---|---|---|
+| Berhasil dipanggil | 9/9 | 9/9 |
+| JSON valid langsung | 100% | 100% |
+| Field lengkap | 100% | 100% |
+| Nama produk sesuai input | 100% | 100% |
+| Info yang dikarang (harga/tahun/nomor) | 0 | 0 |
+| Rata-rata waktu respons | ±4,5 detik | ±53,6 detik |
+| Rata-rata token output | ±930 | ±1.260 |
+
+Kedua model sama-sama patuh pada format dan data input. Perbedaan terbesar ada pada kecepatan: Claude sekitar 12 kali lebih cepat dengan pengaturan bawaan masing-masing model. Penilaian kualitas konten oleh penilai manusia masih berlangsung.
